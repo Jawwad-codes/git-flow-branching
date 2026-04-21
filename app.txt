@@ -1,3 +1,10 @@
 Ecomerce-app
+<<<<<<< HEAD
 Login-feature
 payment-feature-2
+=======
+payment-feature
+add payment method
+hello i am from payment branch
+
+>>>>>>> feature/payment
