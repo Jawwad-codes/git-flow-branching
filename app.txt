@@ -8,3 +8,4 @@ add payment method
 hello i am from payment branch
 
 >>>>>>> feature/payment
+Bug fix  before release
